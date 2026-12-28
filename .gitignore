@@ -1,0 +1,21 @@
+# dataset (trop lourd pour GitHub, le notebook le télécharge)
+data/
+*.tar.gz
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# éditeur et système
+.vscode/
+.idea/
+.github/modernize/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# fichiers temporaires de Word
+~$*
